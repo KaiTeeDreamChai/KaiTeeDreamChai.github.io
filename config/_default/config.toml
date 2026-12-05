@@ -12,6 +12,10 @@ defaultContentLanguage = "zh"
 # 中文分词：让 .Summary / .WordCount / 阅读时长统计正确
 hasCJKLanguage = true
 
+# 关键：不加这行，Hugo 会把「2026-12-06」当成 UTC 零点，
+# 在北京时间早上 8 点前发布当天文章会被当作「未来内容」跳过，构建成功但页面不更新。
+timeZone = "Asia/Shanghai"
+
 [pagination]
     pagerSize = 6
 
