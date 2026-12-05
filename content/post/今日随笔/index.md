@@ -6,7 +6,6 @@ lastmod: 2026-12-06
 slug: horizon-rust-mc-ai
 categories:
   - 随笔
-  - 日常
 tags: []
 draft: false
 ---
