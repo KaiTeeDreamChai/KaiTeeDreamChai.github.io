@@ -1,6 +1,6 @@
 ---
 title: 今日随笔
-description: ''
+description: rust重构mc + ai 改变开源格局
 date: 2026-12-06
 lastmod: 2026-12-06
 slug: horizon-rust-mc-ai
